@@ -1,0 +1,23 @@
+{
+  "id": "5102879",
+  "name": "fp-middle-saystem",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "FP中台项目",
+  "glyphs": [
+    {
+      "icon_id": "44545036",
+      "name": "menu",
+      "font_class": "menu",
+      "unicode": "e611",
+      "unicode_decimal": 58897
+    },
+    {
+      "icon_id": "44545033",
+      "name": "language",
+      "font_class": "lang",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    }
+  ]
+}

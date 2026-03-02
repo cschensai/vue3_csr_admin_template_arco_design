@@ -1,0 +1,128 @@
+@import '~/assets/less/variables.less';
+@import '~/assets/less/common.less';
+@import '~/assets/less/wmCommon.less';
+@import '~/assets/less/arcoCover.less';
+// @import '//at.alicdn.com/t/c/font_4504579_3fdzdkuojdp.css';
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  min-width: 1360px;
+  background: #f9fafb;
+}
+
+html.dark {
+  background: #121212;
+}
+
+a {
+  color: #1a5fa9;
+  cursor: pointer;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+::-webkit-scrollbar-corner {
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover,
+::-webkit-scrollbar-thumb:active {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.arco-table-tr .copy-btn {
+  display: none;
+  cursor: pointer;
+  color: @main-primary-color;
+}
+
+.arco-table-tr:hover {
+  .copy-btn {
+    display: inline-block;
+  }
+}
+
+.arco-tabs-nav-type-card .arco-tabs-tab:last-child {
+  border-radius: 4px;
+}
+
+.arco-tabs-nav-type-card .arco-tabs-tab:first-child {
+  border-radius: 4px;
+}
+
+.arco-menu-light .arco-menu-item.arco-menu-selected {
+  background-color: @main-primary-color;
+  color: #fff;
+}
+
+.arco-select-dropdown .arco-select-option-selected {
+  color: @main-primary-color !important;
+}
+
+.arco-pagination-item-active {
+  background-color: @main-primary-color;
+  color: #fff;
+}
+
+.arco-input-wrapper.arco-input-disabled {
+  border-color: #ccc;
+}
+
+.custome-select-wrap {
+  .arco-select-view-multiple {
+    .arco-select-view-inner {
+      display: flex !important;
+      align-items: center !important;
+      width: 100% !important;
+
+      &:has(.arco-select-view-tag:nth-child(1):nth-last-child(2)) {
+        .arco-select-view-tag {
+          max-width: 160px !important;
+        }
+      }
+
+      .arco-select-view-tag {
+        max-width: 106px;
+      }
+
+      .arco-select-view-tag:nth-child(2) {
+        max-width: 60px !important;
+        padding: 0 2px !important;
+        word-break: normal;
+      }
+
+      .select-label {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        display: inline-block;
+      }
+    }
+
+    &.select-inputing {
+      .arco-select-view-tag {
+        display: none;
+      }
+    }
+  }
+}
